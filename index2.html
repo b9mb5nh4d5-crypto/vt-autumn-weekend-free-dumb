@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebrate VT Autumn // Oct 2-4</title>
+    <!-- Import a bold, geometric font to mimic the Medium Control style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Flat, stark color palette */
+            --bg-color: #F2EFE9;      /* Warm paper/canvas off-white */
+            --text-dark: #1F362A;     /* Deep flat forest green (almost black) */
+            --accent-color: #D34B22;  /* Flat rust orange */
+            --blue-accent: #2C4A58;   /* Flat slate blue */
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Bold Typographic Header */
+        header {
+            border-bottom: 8px solid var(--text-dark);
+            padding-bottom: 20px;
+            margin-bottom: 60px;
+        }
+
+        .title-container {
+            display: flex;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        h1 {
+            font-weight: 900;
+            font-size: clamp(3rem, 8vw, 5rem);
+            text-transform: uppercase;
+            line-height: 0.9;
+            margin: 0;
+            letter-spacing: -2px;
+            color: var(--text-dark);
+        }
+
+        .retirement-note {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--blue-accent);
+            max-width: 240px;
+            line-height: 1.3;
+            margin-bottom: 10px; /* Aligns nicely with the bottom of the giant text */
+        }
+
+        .subtitle {
+            font-weight: 700;
+            color: var(--accent-color);
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            text-transform: uppercase;
+            margin-top: 25px;
+            letter-spacing: 1px;
+        }
+
+        section {
+            margin-bottom: 80px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            border-bottom: 3px solid var(--text-dark);
+            padding-bottom: 5px;
+            margin-top: 0;
+            margin-bottom: 40px;
+            letter-spacing: -1px;
+        }
+
+        /* Stripped down event rows instead of cards */
+        .event-row {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(31, 54, 42, 0.2);
+        }
+
+        @media (min-width: 600px) {
+            .event-row {
+                flex-direction: row;
+            }
+        }
+
+        .event-time {
+            flex: 0 0 160px;
+            font-weight: 900;
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .event-details {
+            flex: 1;
+        }
+
+        h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            line-height: 1.1;
+            color: var(--blue-accent);
+        }
+
+        p {
+            margin: 0 0 15px 0;
+            font-size: 1.05rem;
+        }
+
+        /* Chunky inline links */
+        p a {
+            color: var(--text-dark);
+            font-weight: 700;
+            text-decoration: none;
+            border-bottom: 3px solid var(--accent-color);
+            transition: all 0.2s ease;
+        }
+
+        p a:hover {
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        /* Bold callout boxes */
+        .notice-box {
+            border: 4px solid var(--text-dark);
+            padding: 25px;
+            margin-bottom: 40px;
+            background-color: transparent;
+        }
+
+        .notice-box p {
+            margin: 0;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .notice-box .highlight {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            font-weight: 900;
+        }
+
+        /* Brutalist Button */
+        .btn {
+            display: inline-block;
+            background-color: var(--text-dark);
+            color: var(--bg-color);
+            text-transform: uppercase;
+            font-weight: 900;
+            font-size: 1.2rem;
+            padding: 20px 40px;
+            text-decoration: none;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        @media (min-width: 600px) {
+            .btn {
+                width: auto;
+            }
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        .location-tag {
+            display: inline-block;
+            background-color: var(--text-dark);
+            color: var(--bg-color);
+            padding: 3px 8px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <div class="title-container">
+                <h1>Celebrate<br>Vermont<br>Autumn</h1>
+                <div class="retirement-note">...and Andrew 'SCAAR' Gilmer's military retirement</div>
+            </div>
+            <div class="subtitle">Friday, Oct 2 — Sunday, Oct 4</div>
+        </header>
+
+        <section id="itinerary">
+            <h2>The Plan</h2>
+            
+            <!-- Friday Events -->
+            <div class="event-row">
+                <div class="event-time">Fri // 1400 - 1800</div>
+                <div class="event-details">
+                    <h3>Island Trail Ride & Walk</h3>
+                    <span class="location-tag">Burlington, VT</span>
+                    <p>Explore the Island Line trail by foot or by wheel. We will meet at Local Motion in Burlington for an afternoon ride or walk along the lake or through the city. Bike rentals are available and should be reserved ahead of time.</p>
+                    <p>Reserve equipment: <a href="https://www.localmotion.org/" target="_blank">Local Motion Rentals</a></p>
+                </div>
+            </div>
+
+            <div class="event-row">
+                <div class="event-time">Fri // 1800 - LATE</div>
+                <div class="event-details">
+                    <h3>Zero Gravity Hangout</h3>
+                    <span class="location-tag">Burlington, VT</span>
+                    <p>Join us at Zero Gravity Brewery for a casual dinner and hangout. Reunite with old friends or meet new ones. Seating is plentiful but is first come first served. Food and drinks will be ordered on your own.</p>
+                </div>
+            </div>
+
+            <!-- Saturday Events -->
+            <div class="event-row">
+                <div class="event-time">Sat // MORNING</div>
+                <div class="event-details">
+                    <h3>Explore Mother Nature</h3>
+                    <p>Spend the morning and early afternoon exploring the best of VT in Autumn. Hike Camels Hump (moderate to hard) or Mt. Philo (easy). Drive the notch road, or through Pleasant Valley. Get out and see Mother Nature in all her colorful glory!</p>
+                </div>
+            </div>
+
+            <div class="event-row">
+                <div class="event-time">Sat // 1600 - LATE</div>
+                <div class="event-details">
+                    <h3>Dinner & Bonfire</h3>
+                    <span class="location-tag">29 Governor Peck Rd, Jericho, VT</span>
+                    <p>Join us rain or shine for dinner and a bonfire at our house. The event is outdoor & casual—once the sun goes down it gets chilly fast. Rock your best flannel shirt and get ready to tell your most memorable "I remember when SCAAR ..." story.</p>
+                </div>
+            </div>
+
+            <!-- Sunday Events -->
+            <div class="event-row" style="border-bottom: none;">
+                <div class="event-time">Sun // 1000 - 1400</div>
+                <div class="event-details">
+                    <h3>Birthday Brunch</h3>
+                    <span class="location-tag">29 Governor Peck Rd, Jericho, VT</span>
+                    <p>Join us for Brunch and wish my dad a happy 71st birthday while you either nurse your wounds from a night of poor choices or snicker as you watch others nurse theirs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="lodging">
+            <h2>Lodging & Logistics</h2>
+            
+            <div class="notice-box">
+                <p><span class="highlight">Warning: Leaf Peeping High Season.</span> We highly recommend reserving a place to stay ASAP if you are traveling from out of town as lodging can be a challenge this time of year.</p>
+            </div>
+
+            <div class="event-row">
+                <div class="event-time">CAMPING</div>
+                <div class="event-details">
+                    <h3>Basecamp at the House</h3>
+                    <p>Please feel free to camp anywhere on our combined 80 acres of woods and pasture. We will have some areas mowed and prepped for tents, vans, campers, etc., but won't have any power hookups available for any long duration connections. <em>Select this option on the RSVP form!</em></p>
+                </div>
+            </div>
+
+            <div class="event-row">
+                <div class="event-time">WEATHER</div>
+                <div class="event-details">
+                    <h3>Be Prepared</h3>
+                    <p>Weather is usually fantastic with cool daytime temps of high 50s to low 60s and nighttime temps in the high 30s to low 40s F. But it is VT and the weather can change on a dime so bring a cozy sweater, your favorite t-shirt and jeans, and a rain coat to be prepared. We will have a large event tent in case of rain but our house is pretty small and can only handle so much overflow.</p>
+                </div>
+            </div>
+
+            <div class="event-row">
+                <div class="event-time">STOWE</div>
+                <div class="event-details">
+                    <h3>Traffic Warning</h3>
+                    <p>Stowe is beautiful this time of year but an absolute zoo, so be prepared to get stuck in traffic if you decide to go or stay there during the weekend.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 40px; border-bottom: 2px solid var(--blue-accent); padding-bottom: 5px; display: inline-block;">Area Recommendations</h3>
+            
+            <div style="margin-top: 20px;">
+                <p><strong>BURLINGTON, WINOOSKI, WILLISTON</strong><br>
+                This area is an easy 15-20 minute commute to our house and has a nice variety of accommodations.</p>
+
+                <p style="margin-top: 20px;"><strong>MAD RIVER VALLEY (Warren, Waitsfield, Sugarbush)</strong><br>
+                Home to the Sugarbush ski resort and the scenic Mad River Valley. About a 45-55 minute drive depending on where you stay.<br>
+                <a href="https://www.sugarbush.com/" target="_blank">Sugarbush Resort</a></p>
+
+                <p style="margin-top: 20px;"><strong>UNDERHILL, JEFFERSONVILLE, CAMBRIDGE</strong><br>
+                One of my favorite old school local ski resorts. A great mix of blue-collar VT mixed with resort amenities. About 45-55 minutes away on the West side of Mount Mansfield.<br>
+                <a href="https://www.smuggs.com/" target="_blank">Smuggler's Notch</a></p>
+            </div>
+        </section>
+
+        <section id="rsvp">
+            <h2>RSVP / Registration</h2>
+            <p style="margin-bottom: 30px; font-weight: 700;">Please let us know which events you can attend and if you are interested in camping so we can prep the property.</p>
+            <!-- Replace # with your Google Form URL -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFpe5mQhqEMNrK4iqci0hTC4z1iHC5qEV3K5A3MMh3yBNSCQ/viewform?usp=header" target="_blank" class="btn">Complete RSVP Form</a>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="event-row" style="border-bottom: none; padding-bottom: 0;">
+                <div class="event-time">QUESTIONS?</div>
+                <div class="event-details">
+                    <p>If you have any questions or need more info, hit us up:</p>
+                    <p>
+                        Email: <a href="mailto:gilmermac@mac.com">gilmermac@mac.com</a><br>
+                        Phone: <a href="tel:8027346243">802-734-6243</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
